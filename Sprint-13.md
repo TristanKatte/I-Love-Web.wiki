@@ -1,1 +1,22 @@
-# 
+# Week 1
+
+### Maandag
+
+Op maandag hebben we gezamelijk als groep een Miro bord aangemaakt waar we al onze ideen en inspiratie konden neerzetten en waar we onze persoonlijke doeen hebben neergezet. Daarnaast hebben we ook een Google agenda opgezet, omdat een paar leden van mijn groep moeten co-teachen naast de groepsopdracht.
+
+### Dinsdag
+
+Vandaag heb ik een tutorial gevolg om een template te installeren via de command line van Windows. Dit lukte mij op de eerste poging. Verder heeft mijn team een projectboard opgezet op Github en zijn we begonnen met de taakverdelingen binnen het team.
+
+
+### Woensdag
+
+Woensdag heb ik met Christopher schetsen gemaakt voor de detailpagina van de squadpage. We hebben besloten om de detailpagina op te delen in drie delen, waarbij de foto in het midden komt, de informatie aan de rechterkant en squadnaam aan de linkerkant.
+
+### Donderdag
+
+Donderdag was ik begonnen met het maken van mijn carousel component voor de squadpage. Helaas was er iets verkeerd gegaan in de code waardoor ik de "500 internal error" melding te zien kreeg. Ik heb het daarbij gehouden, omdat ik bang was het hele project te laten crashen.
+
+### Vrijdag
+
+Vrijdag heb ik feedback gegeven op visitekaartjes die de 1e jaarsstudenten van fdnd hebben gemaakt. Verder heeft Christopher mij voorgesteld om de branch waar wij op werken te verwijderen en een nieuwe op te zetten, want ik kon mijn gemaakte werk niet zien met npm run dev in de terminal.
