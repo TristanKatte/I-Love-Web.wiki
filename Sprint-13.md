@@ -20,3 +20,12 @@ Donderdag was ik begonnen met het maken van mijn carousel component voor de squa
 ### Vrijdag
 
 Vrijdag heb ik feedback gegeven op visitekaartjes die de 1e jaarsstudenten van fdnd hebben gemaakt. Verder heeft Christopher mij voorgesteld om de branch waar wij op werken te verwijderen en een nieuwe op te zetten, want ik kon mijn gemaakte werk niet zien met npm run dev in de terminal.
+
+# Week 2
+
+### Maandag
+
+Vandaag heb ik gezamelijk met mijn groepje de workshop "kill your darlings" gevolgd en mede daardoor het oude ontwerp vervangen voor een wat strakker, zakelijker ontwerp voor de squadpage. Verder hebben we met z'n allen een brainstorm gehouden voor het nieuwe, definitieve ontwerp.
+
+### Dinsdag
+
