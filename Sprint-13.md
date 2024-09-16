@@ -29,3 +29,8 @@ Vandaag heb ik gezamelijk met mijn groepje de workshop "kill your darlings" gevo
 
 ### Dinsdag
 
+# Week 3
+
+### Maandag
+
+Vandaag heb ik met mijn groepje een workshop gevolgd over inplannen van tijd en prioriteren van taken binnen een project. Wat ik vandaag geleerd heb zijn de poker tijd methode, de MoSCoW methode als het gaat om in plannen van tijd en een grote taak verdelen in kleinere taken en user stories schrijven als "epics".
