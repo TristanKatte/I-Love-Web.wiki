@@ -29,6 +29,20 @@ Vandaag heb ik gezamelijk met mijn groepje de workshop "kill your darlings" gevo
 
 ### Dinsdag
 
+Vandaag heb ik met Christopher besproken wie de lay-out van de detailpagina doet en wie de data inlaad. Verder hebben we meer schetsen gemaakt om te bepalen welke het uiteindelijke model wordt.
+
+### Woensdag
+
+Vandaag heb ik met behulp van de plugin Svelte preview de basis voor mijn masonry grid klaargemaakt voor het inladen van de data van de squadpage.
+
+### Donderdag
+
+Vandaag heb ik geholpen om het masonry grid in te laden met data vanuit directus in het masonry grid. Het enige wat niet meezat was dat de afbeeldingen buiten proportioneel geplaatst werden desondanks object-fit in css.
+
+### Vrijdag
+
+Vandaag had ik met mijn team een code/design review met docenten, waarbij wij als team erg positieve feedback op kregen. Daarnaast was er vandaag ook een We love Web lezing over toegankelijkheid.
+
 # Week 3
 
 ### Maandag
