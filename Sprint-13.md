@@ -34,3 +34,15 @@ Vandaag heb ik gezamelijk met mijn groepje de workshop "kill your darlings" gevo
 ### Maandag
 
 Vandaag heb ik met mijn groepje een workshop gevolgd over inplannen van tijd en prioriteren van taken binnen een project. Wat ik vandaag geleerd heb zijn de poker tijd methode, de MoSCoW methode als het gaat om in plannen van tijd en een grote taak verdelen in kleinere taken en user stories schrijven als "epics".
+
+### Dinsdag
+
+Vandaag heb ik van mijn taak als issue een branch gemaakt en het grid veranderd naar een normaal grid met behulp van column-count in css.
+
+### Woensdag
+
+Vandaag hebben we een aantal oefeningen als issues behandeld met betrekking tot het inschatten van tijd voor bepaalde taken binnen een project.
+
+### Donderdag
+
+Vandaag was er binnen mijn team besproken over integreren en testen, maar het leeuwendeel van het project is nu compleet afgerond. Ook heb ik zelf Directus aan de praat gekregen en gelinkt aan mijn visitekaartje, wat ik vandaag heb afgerond.
