@@ -46,7 +46,7 @@ Vandaag heb ik een We Love Web lezing bijgewoond van Nicolas Garnier over animat
 
 ### Maandag
 
-Vandaag mocht ik weer mentoren voor de 1e jaars en heb ik feedback aan hen gegeven voor code conventies die binnen de opleiding gehandhaafd worden. Verder heb ik een workshop gevolgd over scrummen, begrippen binnen de opleiding en projectmethodiek. Wat ik vandaag geleerd heb zijn een paar nieuwe begrippen die nog niet behandeld zijn (velocity, product owner) en Hoe je het beste kan scrummen binnen je team. Tot slot heb ik met mijn team besproken wat ik heb gemaakt en wat er nog gedaan moet worden.
+Vandaag mocht ik weer mentoren voor de 1e jaars en heb ik feedback aan hen gegeven voor code conventies die binnen de opleiding gehandhaafd worden. Verder heb ik een workshop gevolgd over scrummen, begrippen binnen de opleiding en projectmethodiek. Wat ik vandaag geleerd heb zijn een paar nieuwe begrippen die nog niet behandeld zijn (velocity, product owner) en Hoe je het beste kan scrummen binnen je team. Tot slot heb ik met mijn team besproken wat ik heb gemaakt en wat er nog gedaan moet worden. Daarnaast heb ik individueel een progressive enhancement toegepast in mijn form element met ```use:enhance``` via de interactieve tutorial van Svelte. Hier heb ik ook geexperimenteerd met use enhance als iemand een langzame internetverbinding heeft.
 
 ### Dinsdag
 
