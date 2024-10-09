@@ -43,3 +43,19 @@ Verder aan mijn leertaak gewerkt vandaag.
 Vandaag heb ik een We Love Web lezing bijgewoond van Nicolas Garnier over animaties en hoe hij ze het best toepast. Daarna hebben we een code/design review gehad over onze code. Mijn code miste een paar kleine dingen, maar zag er over het algemeen wel goed uit. Ook de rest van mijn team kreeg hier positieve feedback op.
 
 ## Week 3
+
+### Maandag
+
+Vandaag mocht ik weer mentoren voor de 1e jaars en heb ik feedback aan hen gegeven voor code conventies die binnen de opleiding gehandhaafd worden. Verder heb ik een workshop gevolgd over scrummen, begrippen binnen de opleiding en projectmethodiek. Wat ik vandaag geleerd heb zijn een paar nieuwe begrippen die nog niet behandeld zijn (velocity, product owner) en Hoe je het beste kan scrummen binnen je team. Tot slot heb ik met mijn team besproken wat ik heb gemaakt en wat er nog gedaan moet worden.
+
+### Dinsdag
+
+Thuis verder mijn leertaak afgerond voor de sprint review.
+
+### Woensdag
+
+Vandaag heb ik met mijn team de 1e sprint review gehad met Shelley. Zij was enthousiast over wat wij als team hebben neergezet, maar heeft een paar punten aangeleverd wat we de volgende keer kunnen doen:
+
+* Vragenlijst neerzetten bij de chatfunctie, gezien de A.I. achterwege wordt gelaten.
+* Animaties ietsjes aanpassen
+* Skip-button mogelijk elders toepassen op het project.
