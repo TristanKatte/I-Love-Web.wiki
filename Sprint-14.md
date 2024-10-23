@@ -59,3 +59,11 @@ Vandaag heb ik met mijn team de 1e sprint review gehad met Shelley. Zij was enth
 * Vragenlijst neerzetten bij de chatfunctie, gezien de A.I. achterwege wordt gelaten.
 * Animaties ietsjes aanpassen
 * Skip-button mogelijk elders toepassen op het project.
+
+### Donderdag
+
+Verder gewerkt aan mijn chatroom in Svelte.
+
+### Vrijdag
+
+Vandaag heb ik met mijn team een kampvuursessie gehouden over hoe de sprint was verlopen. Hier kwam uit dat iedereen meer voor zichzelf werkte dan dat er sprake was van echt samenwerken, dus daar gaan we in Sprint 16 aan werken.
